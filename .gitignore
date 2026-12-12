@@ -1,0 +1,7 @@
+/target
+**/target
+*.piflash
+*.piflash.bak
+*.piflash.tmp
+.DS_Store
+Thumbs.db
